@@ -12,6 +12,11 @@ It combines:
 
 The project is intentionally plain JavaScript and can be loaded directly as an unpacked extension during development.
 
+### First workflow
+
+Start on a public documentation page. Ask for the main heading, compare the answer with the page, then review the action controls before granting more access.
+[Selected changes](./docs/project-tour/changes.md)
+
 ## Technical Reports
 
 - [Security, user consent and Gemini API setup](docs/security-and-providers.md): manual approval boundaries, local LLM network access, optional detailed HTTP diagnostics, and Google AI Studio free-tier integration.
